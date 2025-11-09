@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Office temp files
+~$*
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
