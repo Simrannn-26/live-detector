@@ -1,2 +1,12 @@
-# live-detector
-This project uses the YOLOv8 (You Only Look Once) model developed by Ultralytics, integrated with OpenCV, to perform real-time object detection from images, videos, and webcam streams.
+# YOLOv8 Object Detection
+
+This project uses YOLOv8 (Ultralytics) to detect objects in images, videos, and live webcam feeds.  
+Supports:
+
+- Image detection
+- Video detection
+- Webcam live detection (Mac-friendly)
+
+## Usage
+```bash
+python detect.py
